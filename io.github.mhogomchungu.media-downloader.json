@@ -7337,8 +7337,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/mhogomchungu/media-downloader.git",
-                    "tag": "5.6.8",
-                    "commit": "93649266fe5a3c6096d3290e7285a51358ec2815",
+                    "tag": "5.6.9",
+                    "commit": "469ce93703c6023c2993a278f9ad0af0c2ad3767",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^([\\d.]+)$"
